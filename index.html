@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moon Network — Guarantee</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #c82de3;
+            --primary-glow: rgba(200, 45, 227, 0.15);
+            --primary-dim: rgba(200, 45, 227, 0.06);
+            --bg-deep: #080808;
+            --card-bg: rgba(14, 14, 14, 0.95);
+            --border: rgba(255, 255, 255, 0.07);
+            --border-glow: rgba(200, 45, 227, 0.3);
+            --text-main: #f4f4f5;
+            --text-muted: #71717a;
+            --text-soft: #a1a1aa;
+            --green: #22c55e;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg-deep);
+            color: var(--text-main);
+            min-height: 100vh;
+            padding: 48px 20px;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: -400px; left: 50%;
+            transform: translateX(-50%);
+            width: 900px; height: 700px;
+            background: radial-gradient(ellipse, rgba(200,45,227,0.06) 0%, transparent 70%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .brand-name {
+            font-size: 2.8rem;
+            font-weight: 900;
+            letter-spacing: -0.05em;
+            background: linear-gradient(135deg, #fff 40%, var(--primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 8px;
+        }
+
+        .brand-label {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--primary);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .title {
+            font-size: 2.4rem;
+            font-weight: 800;
+            text-align: center;
+            margin: 20px 0 12px;
+            letter-spacing: -0.03em;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            max-width: 620px;
+            margin: 0 auto 60px;
+        }
+
+        .section {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 42px 48px;
+            margin-bottom: 28px;
+            position: relative;
+        }
+
+        .section-title {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 22px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-title::before {
+            content: '';
+            width: 28px;
+            height: 3px;
+            background: var(--primary);
+            border-radius: 3px;
+        }
+
+        .content {
+            color: var(--text-soft);
+            font-size: 1.02rem;
+        }
+
+        .content p {
+            margin-bottom: 22px;
+        }
+
+        .content p:last-child {
+            margin-bottom: 0;
+        }
+
+        .highlight {
+            background: var(--primary-dim);
+            border-left: 4px solid var(--primary);
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin: 28px 0;
+        }
+
+        .footer {
+            margin-top: 80px;
+            text-align: center;
+            padding: 32px;
+            border-top: 1px solid var(--border);
+        }
+
+        .footer-link {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            margin-bottom: 40px;
+            transition: all 0.2s;
+        }
+
+        .back-btn:hover {
+            color: var(--text-main);
+        }
+
+        @media (max-width: 640px) {
+            .section {
+                padding: 32px 24px;
+            }
+            .title {
+                font-size: 2rem;
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moon Network — Guarantee</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #c82de3;
+            --primary-glow: rgba(200, 45, 227, 0.15);
+            --primary-dim: rgba(200, 45, 227, 0.06);
+            --bg-deep: #080808;
+            --card-bg: rgba(14, 14, 14, 0.95);
+            --border: rgba(255, 255, 255, 0.07);
+            --border-glow: rgba(200, 45, 227, 0.3);
+            --text-main: #f4f4f5;
+            --text-muted: #71717a;
+            --text-soft: #a1a1aa;
+            --green: #22c55e;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg-deep);
+            color: var(--text-main);
+            min-height: 100vh;
+            padding: 48px 20px;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: -400px; left: 50%;
+            transform: translateX(-50%);
+            width: 900px; height: 700px;
+            background: radial-gradient(ellipse, rgba(200,45,227,0.06) 0%, transparent 70%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .brand-name {
+            font-size: 2.8rem;
+            font-weight: 900;
+            letter-spacing: -0.05em;
+            background: linear-gradient(135deg, #fff 40%, var(--primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 8px;
+        }
+
+        .brand-label {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--primary);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .title {
+            font-size: 2.4rem;
+            font-weight: 800;
+            text-align: center;
+            margin: 20px 0 12px;
+            letter-spacing: -0.03em;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            max-width: 620px;
+            margin: 0 auto 60px;
+        }
+
+        .section {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 42px 48px;
+            margin-bottom: 28px;
+            position: relative;
+        }
+
+        .section-title {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 22px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-title::before {
+            content: '';
+            width: 28px;
+            height: 3px;
+            background: var(--primary);
+            border-radius: 3px;
+        }
+
+        .content {
+            color: var(--text-soft);
+            font-size: 1.02rem;
+        }
+
+        .content p {
+            margin-bottom: 22px;
+        }
+
+        .content p:last-child {
+            margin-bottom: 0;
+        }
+
+        .highlight {
+            background: var(--primary-dim);
+            border-left: 4px solid var(--primary);
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin: 28px 0;
+        }
+
+        .footer {
+            margin-top: 80px;
+            text-align: center;
+            padding: 32px;
+            border-top: 1px solid var(--border);
+        }
+
+        .footer-link {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            margin-bottom: 40px;
+            transition: all 0.2s;
+        }
+
+        .back-btn:hover {
+            color: var(--text-main);
+        }
+
+        @media (max-width: 640px) {
+            .section {
+                padding: 32px 24px;
+            }
+            .title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Back Button -->
+        <a href="#" onclick="history.back()" class="back-btn">
+            ← Back to Receipt
+        </a>
+
+        <!-- Header -->
+        <div class="header">
+            <div class="brand-label">MOON NETWORK</div>
+            <div class="brand-name">Guarantee</div>
+        </div>
+
+        <h1 class="title">Our Promise to You</h1>
+        <p class="subtitle">
+            At Moon Network, customer trust and satisfaction are our highest priorities. 
+            We strive to provide greater value than comparable services.
+        </p>
+
+        <!-- Why Choose Moon -->
+        <div class="section">
+            <div class="section-title">Why Choose Moon Network?</div>
+            <div class="content">
+                <p>We are proud to have served over 100+ customers with consistently positive feedback. Every interaction is built on transparency, reliability, and long-term value.</p>
+            </div>
+        </div>
+
+        <!-- Purchase Verification -->
+        <div class="section">
+            <div class="section-title">Purchase Verification</div>
+            <div class="content">
+                <p>Every purchase includes a detailed electronic receipt (e-receipt). Your e-receipt serves as official proof of ownership and can be used for any verification needs.</p>
+            </div>
+        </div>
+
+        <!-- Refund Policy -->
+        <div class="section">
+            <div class="section-title">Refund Policy</div>
+            <div class="content">
+                <p>We offer a clearly defined refund period. Refund requests are considered during the eligible timeframe and must include a valid reason in accordance with our refund policy.</p>
+            </div>
+        </div>
+
+        <!-- Lifetime License -->
+        <div class="section">
+            <div class="section-title">Lifetime License Protection</div>
+            <div class="content">
+                <p>If you have purchased a Lifetime plan and Moon Network temporarily ceases operation but later resumes service, your lifetime access can be restored. Simply contact the owner via direct message and provide proof of your original purchase.</p>
+            </div>
+        </div>
+
+        <!-- Ownership Confirmation -->
+        <div class="section">
+            <div class="section-title">Ownership Confirmation</div>
+            <div class="content">
+                <p>In certain cases, additional ownership verification may be required. You may be asked to send a small verification payment (e.g., $0.10) from the original payment method. This amount can be refunded upon request after verification is completed.</p>
+            </div>
+        </div>
+
+        <!-- Privacy & Security -->
+        <div class="section">
+            <div class="section-title">Privacy &amp; Security</div>
+            <div class="content">
+                <p>Moon Network is committed to protecting your privacy. We do not store or log sensitive user data, including account information, login history, or activity records. Your personal information is never sold or shared with third parties.</p>
+                <p>If you joined Moon Network through a reseller or middleman, they may have access only to the information you voluntarily provided to them, such as your username.</p>
+            </div>
+        </div>
+
+        <!-- Support -->
+        <div class="section">
+            <div class="section-title">Support</div>
+            <div class="content">
+                <p>If you encounter any issues, have questions, or would like to share suggestions, please contact us directly via direct message. We are committed to providing timely support and continuously improving our service.</p>
+            </div>
+        </div>
+
+        <!-- Join Today -->
+        <div class="section highlight">
+            <div class="section-title">Join Moon Network Today</div>
+            <div class="content">
+                <p>Experience a service built on reliability, transparency, and customer satisfaction.</p>
+                <p style="margin-top: 18px;">
+                    <strong>Website:</strong> 
+                    <a href="https://moonnetwork.online" target="_blank" class="footer-link">https://moonnetwork.online</a>
+                </p>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p style="color: var(--text-muted); font-size: 0.9rem;">
+                Moon Network © 2026 • All Rights Reserved
+            </p>
+            <p style="margin-top: 8px; font-size: 0.8rem; color: #555;">
+                Built with trust • Designed for clarity
+            </p>
+        </div>
+    </div>
+</body>
+</html>
